@@ -8,6 +8,7 @@
 
 **Embedded Software Engineer** · Barcelona
 
+[![Website](https://img.shields.io/badge/Website-cristianperez.dev-2F81F7?logo=googlechrome&logoColor=white)](https://cristianperez.dev)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-cristianperezdiaz-0A66C2?logo=linkedin&logoColor=white)](https://linkedin.com/in/cristianperezdiaz)
 
 Firmware, industrial communications and real-time systems, mostly in **C/C++** and **Python**, close to the hardware/software boundary.
@@ -23,6 +24,7 @@ Firmware, industrial communications and real-time systems, mostly in **C/C++** a
 ![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
 ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white)
 ![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge)
 
@@ -63,7 +65,7 @@ Firmware, industrial communications and real-time systems, mostly in **C/C++** a
 
 ---
 
-## 🚀 Featured project
+## 🚀 Featured projects
 
 <table>
   <tr>
@@ -98,4 +100,51 @@ Firmware, industrial communications and real-time systems, mostly in **C/C++** a
       </p>
     </td>
   </tr>
+  <tr>
+    <td width="50%" align="center">
+      <a href="https://github.com/Cristianperezd/rem83-led">
+        <img src="https://raw.githubusercontent.com/Cristianperezd/rem83-led/main/docs/screenshot.png" width="100%" alt="rem83-led desktop app controlling the keyboard's RGB effects" />
+      </a>
+    </td>
+    <td width="50%">
+      <h3><a href="https://github.com/Cristianperezd/rem83-led">⌨️ rem83-led</a></h3>
+      <p>Desktop app to control the RGB lighting of the REM83 keyboard (Sinowealth <code>258A:0049</code>) without the vendor software.</p>
+      <ul>
+        <li>USB HID protocol reverse-engineered and documented</li>
+        <li>Effects, colors from the keyboard's palette, brightness and speed</li>
+        <li>Safe writes: device verification and automatic backup before every write</li>
+        <li>Installer and portable builds published by CI</li>
+      </ul>
+      <p>
+        <a href="https://github.com/Cristianperezd/rem83-led/releases/latest"><img src="https://img.shields.io/github/v/release/Cristianperezd/rem83-led?style=flat-square&label=release" alt="Latest release" /></a>
+        <img src="https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white" alt="Rust" />
+        <img src="https://img.shields.io/badge/egui-30363D?style=flat-square" alt="egui" />
+        <img src="https://img.shields.io/badge/USB_HID-30363D?style=flat-square" alt="USB HID" />
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <a href="https://github.com/Cristianperezd/deskgear">
+        <img src="https://raw.githubusercontent.com/Cristianperezd/deskgear/main/docs/images/taskbar-dark.png" width="100%" alt="deskgear showing headset and mouse battery in the Windows taskbar" />
+      </a>
+    </td>
+    <td width="50%">
+      <h3><a href="https://github.com/Cristianperezd/deskgear">🎧 deskgear</a></h3>
+      <p>Headset and mouse battery in the Windows taskbar over HID (Logitech PRO X 2, MCHOSE), no vendor app needed.</p>
+      <ul>
+        <li>Device protocols documented in the repo</li>
+        <li>Lightweight tray app with low-battery notifications</li>
+        <li>Notifies about new releases and updates in one click</li>
+      </ul>
+      <p>
+        <a href="https://github.com/Cristianperezd/deskgear/releases/latest"><img src="https://img.shields.io/github/v/release/Cristianperezd/deskgear?style=flat-square&label=release" alt="Latest release" /></a>
+        <img src="https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white" alt="Rust" />
+        <img src="https://img.shields.io/badge/HID-30363D?style=flat-square" alt="HID" />
+        <img src="https://img.shields.io/badge/Windows-0078D4?style=flat-square" alt="Windows" />
+      </p>
+    </td>
+  </tr>
 </table>
+
+<p align="center">More write-ups on <a href="https://cristianperez.dev">cristianperez.dev</a>.</p>
