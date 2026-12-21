@@ -112,6 +112,7 @@ Firmware, industrial communications and real-time systems, mostly in **C/C++** a
       <ul>
         <li>USB HID protocol reverse-engineered and documented</li>
         <li>Effects, colors from the keyboard's palette, brightness and speed</li>
+        <li>Profiles to switch between lighting setups in one click</li>
         <li>Safe writes: device verification and automatic backup before every write</li>
         <li>Installer and portable builds published by CI</li>
       </ul>
@@ -142,6 +143,29 @@ Firmware, industrial communications and real-time systems, mostly in **C/C++** a
         <img src="https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white" alt="Rust" />
         <img src="https://img.shields.io/badge/HID-30363D?style=flat-square" alt="HID" />
         <img src="https://img.shields.io/badge/Windows-0078D4?style=flat-square" alt="Windows" />
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <a href="https://github.com/Cristianperezd/pulsepad">
+        <img src="https://raw.githubusercontent.com/Cristianperezd/pulsepad/main/docs/live.gif" width="100%" alt="Pulsepad showing live CPU, GPU, memory and network graphs above three touch buttons" />
+      </a>
+    </td>
+    <td width="50%">
+      <h3><a href="https://github.com/Cristianperezd/pulsepad">📱 Pulsepad</a></h3>
+      <p>Turns a spare phone into a live PC monitor with touch buttons, over the local network. The phone only needs a browser.</p>
+      <ul>
+        <li>Pairs with a QR code, no app to install on the phone</li>
+        <li>CPU, GPU, memory, network and disk, with temperatures on Windows</li>
+        <li>Buttons for media keys, shortcuts, apps, commands and links</li>
+        <li>The phone can only trigger actions configured on the PC</li>
+      </ul>
+      <p>
+        <a href="https://github.com/Cristianperezd/pulsepad/actions/workflows/test.yml"><img src="https://img.shields.io/github/actions/workflow/status/Cristianperezd/pulsepad/test.yml?branch=main&style=flat-square&label=tests" alt="Tests" /></a>
+        <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+        <img src="https://img.shields.io/badge/Node.js-5FA04E?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
+        <img src="https://img.shields.io/badge/WebSocket-30363D?style=flat-square" alt="WebSocket" />
       </p>
     </td>
   </tr>
