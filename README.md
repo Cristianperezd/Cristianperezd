@@ -71,16 +71,16 @@ Firmware, industrial communications and real-time systems, mostly in **C/C++** a
   <tr>
     <td width="50%" align="center">
       <a href="https://github.com/Cristianperezd/TFG-Snake">
-        <img src="https://raw.githubusercontent.com/Cristianperezd/TFG-Snake/main/docs/astar-demo.gif" width="100%" alt="A* agent playing Snake, showing its planned path and the cells it explored" />
+        <img src="https://raw.githubusercontent.com/Cristianperezd/TFG-Snake/main/docs/safe-astar-demo.gif" width="100%" alt="Safe A* agent playing a whole game of Snake, sped up, until it almost fills the board" />
       </a>
     </td>
     <td width="50%">
       <h3><a href="https://github.com/Cristianperezd/TFG-Snake">🐍 TFG-Snake</a></h3>
       <p>Bachelor's thesis. A Snake game built in Pygame to compare classic search agents (<b>GBFS</b>, <b>A*</b>) with reinforcement learning (<b>PPO</b>).</p>
-      <p>Over 50 games, <b>A* averaged 78 points</b> versus 21 for PPO. Now revisited as a maintained project:</p>
+      <p>Version 2 adds <b>Safe A*</b>, which averages <b>617 of 622 possible apples</b> over 50 games. The original A* averages 79.</p>
       <ul>
-        <li>Playable in the browser, no install needed</li>
-        <li>Live view of the path A* plans and the cells it explores</li>
+        <li>Browser version in TypeScript, for desktop and phones</li>
+        <li>Four agents to watch or compare side by side</li>
         <li>Pretrained PPO agent, ready to run</li>
         <li><code>snake-ai</code> CLI, regression tests and CI</li>
         <li>Semantic versioning, from the original thesis (v1.0.0) onwards</li>
@@ -94,6 +94,7 @@ Firmware, industrial communications and real-time systems, mostly in **C/C++** a
       </p>
       <p>
         <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+        <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
         <img src="https://img.shields.io/badge/Pygame-30363D?style=flat-square" alt="Pygame" />
         <img src="https://img.shields.io/badge/Gymnasium-30363D?style=flat-square" alt="Gymnasium" />
         <img src="https://img.shields.io/badge/Stable_Baselines_3-30363D?style=flat-square" alt="Stable Baselines 3" />
